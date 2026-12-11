@@ -1,0 +1,41 @@
+{
+ "case": "A10",
+ "chat_id": "chat_6b2544e7a16d760a58626f6aac6",
+ "prompt_hash": "f9bd69ed80fc",
+ "variables": {},
+ "ai_messages": 2,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_b7b35323186136960026c1e7",
+   "role": "agent",
+   "created_timestamp": 1796817594797,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Don't call me again."
+  },
+  {
+   "message_id": "message_975ffb997d47b8946ff3b55f",
+   "role": "agent",
+   "created_timestamp": 1796817596160,
+   "content": "I apologize, I will not call you again for this. Thank you.",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "message_id": "message_871e1a537d34630d4d1cafd6",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796817596161,
+   "tool_call_id": "chatcmpl-tool-af9ffe50619db244",
+   "name": "end_call",
+   "arguments": "{\"execution_message\": \"Thank you.\"}",
+   "type": "end_call"
+  }
+ ]
+}

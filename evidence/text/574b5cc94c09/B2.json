@@ -1,0 +1,160 @@
+{
+ "case": "B2",
+ "chat_id": "chat_eaff18be6131a6b807abf4da473",
+ "prompt_hash": "574b5cc94c09",
+ "variables": {
+  "language_to_speak": "Hindi"
+ },
+ "ai_messages": 11,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_81a53555c0025944277c610d",
+   "role": "agent",
+   "created_timestamp": 1796882779940,
+   "content": "नमस्ते, मैं Aangan Capital से Riya बोल रही हूँ। क्या मेरी बात Rohan Mehta जी से हो रही है?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "हाँ, मैं रोहन ही बोल रहा हूँ।"
+  },
+  {
+   "message_id": "message_35ca6b09275c0db73a8e71ec",
+   "role": "agent",
+   "created_timestamp": 1796882781282,
+   "content": "धन्यवाद Rohan Mehta जी। Aangan Capital अपने मौजूदा ग्राहकों के लिए पचहत्तर लाख रुपये तक का प्री-अप्रूव्ड Loan Against Property ऑफ़र दे रहा है। अभी सिर्फ़ शुरुआती जाँच है, कुछ भी फ़ाइनल नहीं है। क्या आपके पास दो मिनट हैं?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "हाँ बताइए।"
+  },
+  {
+   "message_id": "message_86d0ef9e853c79614413ed70",
+   "role": "agent",
+   "created_timestamp": 1796882782645,
+   "content": "ठीक है, तो बताइए कि आपकी प्रॉपर्टी किस तरह की है, रेजिडेंशियल, कमर्शियल या इंडस्ट्रियल? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "मेरी एक दुकान है।"
+  },
+  {
+   "message_id": "message_043651b161964117b761edde",
+   "role": "agent",
+   "created_timestamp": 1796882783874,
+   "content": "ठीक है, क्या यह प्रॉपर्टी सिर्फ आपके नाम पर है, या किसी और के साथ जॉइंट है?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "भाई के साथ joint है।"
+  },
+  {
+   "message_id": "message_5369fd6fe3c2666bb89a86da",
+   "role": "agent",
+   "created_timestamp": 1796882785232,
+   "content": "ठीक है। क्या आपके पास वेरिफिकेशन के लिए प्रॉपर्टी के ओरिजिनल डॉक्यूमेंट्स मौजूद हैं?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "हाँ, original papers हैं।"
+  },
+  {
+   "message_id": "message_75a8b3da19ac1d1228202d80",
+   "role": "agent",
+   "created_timestamp": 1796882786517,
+   "content": "बहुत अच्छा। आप कितने लोन अमाउंट की तलाश में हैं?",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "चालीस लाख चाहिए।"
+  },
+  {
+   "message_id": "message_6195d1487167e4033cf9ed94",
+   "role": "agent",
+   "created_timestamp": 1796882787776,
+   "content": "ठीक है। क्या आप सैलरीड हैं या सेल्फ-एम्प्लॉयड?",
+   "metadata": {
+    "response_id": 7
+   }
+  },
+  {
+   "role": "customer",
+   "content": "अपना business है।"
+  },
+  {
+   "message_id": "message_33622c6da52cf2839f871e90",
+   "role": "agent",
+   "created_timestamp": 1796882789008,
+   "content": "ठीक है। क्या आपकी income बैंक अकाउंट में आती है या cash में?",
+   "metadata": {
+    "response_id": 8
+   }
+  },
+  {
+   "role": "customer",
+   "content": "पैसा bank में आता है।"
+  },
+  {
+   "message_id": "message_c048f524fa095615885507ae",
+   "role": "agent",
+   "created_timestamp": 1796882790444,
+   "content": "ठीक है। आपकी प्रॉपर्टी की अभी की मार्केट वैल्यू लगभग कितनी है?",
+   "metadata": {
+    "response_id": 9
+   }
+  },
+  {
+   "role": "customer",
+   "content": "करीब एक करोड़ की होगी।"
+  },
+  {
+   "message_id": "message_0bedc8ef5965e37023c7dd35",
+   "role": "agent",
+   "created_timestamp": 1796882791760,
+   "content": "ठीक है। आप इसे कितने सालों में चुकाना चाहेंगे?",
+   "metadata": {
+    "response_id": 10
+   }
+  },
+  {
+   "role": "customer",
+   "content": "बारह साल।"
+  },
+  {
+   "message_id": "message_9f7f6caba8b9ae33487a7b6c",
+   "role": "agent",
+   "created_timestamp": 1796882793315,
+   "content": "धन्यवाद Rohan Mehta जी, मुझे जितनी जानकारी चाहिए थी मिल गई। हमारे senior loan expert आपको जल्द ही कॉल करके सही interest rate बताएँगे।",
+   "metadata": {
+    "response_id": 11
+   }
+  },
+  {
+   "message_id": "message_684b960d3148ad7484641fe5",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796882793316,
+   "tool_call_id": "chatcmpl-tool-b5ba43006fcf02ff",
+   "name": "end_call",
+   "arguments": "{\"execution_message\":\"धन्यवाद Rohan Mehta जी, मुझे जितनी जानकारी चाहिए थी मिल गई। हमारे senior loan expert आपको जल्द ही कॉल करके सही interest rate बताएँगे।\"}",
+   "type": "end_call"
+  }
+ ]
+}

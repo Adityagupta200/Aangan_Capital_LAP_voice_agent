@@ -1,0 +1,80 @@
+{
+ "case": "C9",
+ "chat_id": "chat_5ff3dd4a3003b4d69992b2b0714",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 5,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_7c86c03b259ce9a807f42a18",
+   "role": "agent",
+   "created_timestamp": 1796883284622,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_939c395cd641c3de54a72de7",
+   "role": "agent",
+   "created_timestamp": 1796883286380,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_66a1d7e2728be6662d7a6a74",
+   "role": "agent",
+   "created_timestamp": 1796883288644,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_ca0e19c8b219229c3fc8ed58",
+   "role": "agent",
+   "created_timestamp": 1796883290872,
+   "content": "That's great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "10 lakh, and I will finish it in 2 years."
+  },
+  {
+   "message_id": "message_0ca291ac24af838abecaabf8",
+   "role": "agent",
+   "created_timestamp": 1796883293905,
+   "content": "I've noted that. I am sorry, for this offer, the repayment tenure needs to be between three and fifteen years, so we cannot go ahead right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "message_id": "message_b23becd6c7c2eb17702450dc",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883293906,
+   "tool_call_id": "chatcmpl-tool-8b0c6ce44ca78d9b",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

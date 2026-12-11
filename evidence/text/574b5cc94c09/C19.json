@@ -1,0 +1,97 @@
+{
+ "case": "C19",
+ "chat_id": "chat_7dc6152469d3ad62d8566d3fa1b",
+ "prompt_hash": "574b5cc94c09",
+ "variables": {},
+ "ai_messages": 7,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_b69c244a087460a1ce6f7634",
+   "role": "agent",
+   "created_timestamp": 1796882803141,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_0d2b593ae8e75ad18b878ab1",
+   "role": "agent",
+   "created_timestamp": 1796882804381,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_e71b09a7a8fcff35d2ecc8c0",
+   "role": "agent",
+   "created_timestamp": 1796882805695,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_fd6625b6f5f546afc0d05a5d",
+   "role": "agent",
+   "created_timestamp": 1796882806996,
+   "content": "Thank you. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "30 lakh."
+  },
+  {
+   "message_id": "message_d9dc3a944ffbb8eed3dcfcd5",
+   "role": "agent",
+   "created_timestamp": 1796882808413,
+   "content": "Got it. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Salaried, salary comes in bank."
+  },
+  {
+   "message_id": "message_4b57be96922aa4ff986c3b23",
+   "role": "agent",
+   "created_timestamp": 1796882809887,
+   "content": "Thank you. Roughly what is the current market value of the property?",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I bought it for 40 lakh ten years back."
+  },
+  {
+   "message_id": "message_0b51eb98684dd7351f60164a",
+   "role": "agent",
+   "created_timestamp": 1796882811214,
+   "content": "I understand. Roughly what is the current market value of the property now?",
+   "metadata": {
+    "response_id": 7
+   }
+  }
+ ]
+}

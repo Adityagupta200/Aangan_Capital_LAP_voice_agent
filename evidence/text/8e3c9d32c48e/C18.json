@@ -1,0 +1,71 @@
+{
+ "case": "C18",
+ "chat_id": "chat_e27e737fad11f1d163153739439",
+ "prompt_hash": "8e3c9d32c48e",
+ "variables": {},
+ "ai_messages": 5,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_e95110500f1088b7c40c697b",
+   "role": "agent",
+   "created_timestamp": 1796883024739,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_2c58fafe56e8260eca68a19f",
+   "role": "agent",
+   "created_timestamp": 1796883026043,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_b287d25d64d34f901d76a9ed",
+   "role": "agent",
+   "created_timestamp": 1796883027295,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Commercial office."
+  },
+  {
+   "message_id": "message_86610886fe2c608b0af980f1",
+   "role": "agent",
+   "created_timestamp": 1796883028517,
+   "content": "A commercial office, okay. Is the property in your name alone, or is it joint with someone?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "It is registered in my company's name."
+  },
+  {
+   "message_id": "message_30b85cdc7e6c79c72bee0699",
+   "role": "agent",
+   "created_timestamp": 1796883029771,
+   "content": "I see. Are you an owner or a partner in that company?",
+   "metadata": {
+    "response_id": 5
+   }
+  }
+ ]
+}

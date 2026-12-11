@@ -1,0 +1,93 @@
+{
+ "case": "C4",
+ "chat_id": "chat_c92265b8c95b4f01bb344500cc8",
+ "prompt_hash": "5ac642a5f9f1",
+ "variables": {},
+ "ai_messages": 6,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_7e4640fdbabd06cd65af9e58",
+   "role": "agent",
+   "created_timestamp": 1796884150812,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_59dbcc8b21a23967695348f1",
+   "role": "agent",
+   "created_timestamp": 1796884152065,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_c41a428b517a010ee5829602",
+   "role": "agent",
+   "created_timestamp": 1796884153246,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only mine."
+  },
+  {
+   "message_id": "message_58cf319204a1c6f8a9063293",
+   "role": "agent",
+   "created_timestamp": 1796884154500,
+   "content": "Got it. Do you have the original property documents available for verification?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "The originals are with my bank."
+  },
+  {
+   "message_id": "message_949a0868b08775c6ce327901",
+   "role": "agent",
+   "created_timestamp": 1796884155879,
+   "content": "Is that because of a loan on this property? ",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "No loan. They are in a locker and I cannot get them."
+  },
+  {
+   "message_id": "message_a1bc00c03153b434b9178ece",
+   "role": "agent",
+   "created_timestamp": 1796884157168,
+   "content": "I understand. Since the original documents are not available for verification, we cannot go ahead with this offer right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "message_id": "message_8dfd21878da11880a93075c9",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796884157169,
+   "tool_call_id": "chatcmpl-tool-96e1892ae7a58ee8",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

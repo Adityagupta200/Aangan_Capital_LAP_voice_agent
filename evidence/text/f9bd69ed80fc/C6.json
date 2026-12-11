@@ -1,0 +1,119 @@
+{
+ "case": "C6",
+ "chat_id": "chat_9cbf9012a078dc02f29abee75a9",
+ "prompt_hash": "f9bd69ed80fc",
+ "variables": {},
+ "ai_messages": 8,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_0752a2d9ba4422d082299256",
+   "role": "agent",
+   "created_timestamp": 1796817670218,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_bc9b0e7c6dc7afb1957414bc",
+   "role": "agent",
+   "created_timestamp": 1796817671444,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_8e4ba08b66124eda231b8df3",
+   "role": "agent",
+   "created_timestamp": 1796817672612,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Commercial shop."
+  },
+  {
+   "message_id": "message_25aca1d846278375151a08b2",
+   "role": "agent",
+   "created_timestamp": 1796817674067,
+   "content": "Got it. Is the property in your name alone, or is it joint with someone?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Joint with my brother."
+  },
+  {
+   "message_id": "message_4e457226aa675ce4b956ffb4",
+   "role": "agent",
+   "created_timestamp": 1796817675485,
+   "content": "That's fine. Do you have the original property documents available for verification?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes I have originals."
+  },
+  {
+   "message_id": "message_26432bee76526654c0597aa3",
+   "role": "agent",
+   "created_timestamp": 1796817676822,
+   "content": "Great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "30 lakh."
+  },
+  {
+   "message_id": "message_855c7de32724a1f416d82818",
+   "role": "agent",
+   "created_timestamp": 1796817678002,
+   "content": "Got it. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 7
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Self-employed, I get cash and deposit it in the bank."
+  },
+  {
+   "message_id": "message_3ffb77140f8265b69035b1e0",
+   "role": "agent",
+   "created_timestamp": 1796817679412,
+   "content": "I'm sorry, this offer is only for income received in the bank, so we cannot go ahead with it right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 8
+   }
+  },
+  {
+   "message_id": "message_a735a3502ce6c385431dcb67",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796817679413,
+   "tool_call_id": "chatcmpl-tool-8233026d0044c750",
+   "name": "end_call",
+   "arguments": "{\"execution_message\": \"Thank you for your time.\"}",
+   "type": "end_call"
+  }
+ ]
+}

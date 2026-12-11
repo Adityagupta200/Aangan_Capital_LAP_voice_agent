@@ -1,0 +1,41 @@
+{
+ "case": "A6",
+ "chat_id": "chat_15f3c9d885fbc6f7e6cf6edd68b",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 2,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_3b0d4daa26702e0fa9623a62",
+   "role": "agent",
+   "created_timestamp": 1796883202422,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, but I am busy. Call me tomorrow evening."
+  },
+  {
+   "message_id": "message_8185eb2287055da7a39cfc70",
+   "role": "agent",
+   "created_timestamp": 1796883203770,
+   "content": "Sure, tomorrow, Friday, December eleventh, in the evening. I have noted that, our team will try to reach you around then. Thank you.",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "message_id": "message_fccb218427e0f787fd8c6fb0",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883203771,
+   "tool_call_id": "chatcmpl-tool-b5417e6118d46642",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "case": "C14",
+ "chat_id": "chat_42e24795ebcc26bea68e891db45",
+ "prompt_hash": "cb6aa2bfee53",
+ "variables": {},
+ "ai_messages": 8,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_a61d0451b055bd0e0b75fb26",
+   "role": "agent",
+   "created_timestamp": 1796883748958,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_b54dff8f8a308c336d3a30c8",
+   "role": "agent",
+   "created_timestamp": 1796883750188,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_c09456b712f85df7b9974123",
+   "role": "agent",
+   "created_timestamp": 1796883751417,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_90f56c9ad375c2f97a5f4572",
+   "role": "agent",
+   "created_timestamp": 1796883753196,
+   "content": "That's great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "20 lakh."
+  },
+  {
+   "message_id": "message_a0eb2fb6cb8863bf6229881d",
+   "role": "agent",
+   "created_timestamp": 1796883754517,
+   "content": "Got it. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Salaried, salary in bank."
+  },
+  {
+   "message_id": "message_939725935797520acc73856b",
+   "role": "agent",
+   "created_timestamp": 1796883755836,
+   "content": "Okay. Roughly what is the current market value of the property?",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I won't tell you that."
+  },
+  {
+   "message_id": "message_3bea7f8e5c5e81527942e72f",
+   "role": "agent",
+   "created_timestamp": 1796883757257,
+   "content": "I understand. Could you give me a rough estimate of what the property would be worth today?",
+   "metadata": {
+    "response_id": 7
+   }
+  },
+  {
+   "role": "customer",
+   "content": "No, I don't want to say."
+  },
+  {
+   "message_id": "message_4c77510ebc7523e149f42931",
+   "role": "agent",
+   "created_timestamp": 1796883758690,
+   "content": "I understand. Since I couldn't get all the details, I cannot take this forward right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 8
+   }
+  },
+  {
+   "message_id": "message_153106c43cf59d8deabaaa82",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883758691,
+   "tool_call_id": "chatcmpl-tool-99aca1b0bee9029b",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

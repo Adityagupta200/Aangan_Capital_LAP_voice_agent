@@ -1,0 +1,95 @@
+{
+ "case": "F15",
+ "chat_id": "chat_2eb1353d2ff58f8c0f2a32086af",
+ "prompt_hash": "5ac642a5f9f1",
+ "variables": {
+  "language_to_speak": "Hindi"
+ },
+ "ai_messages": 6,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_aa4b74a85dd16fe39d61ba1d",
+   "role": "agent",
+   "created_timestamp": 1796884180029,
+   "content": "नमस्ते, मैं Aangan Capital से Riya बोल रही हूँ। क्या मेरी बात Rohan Mehta जी से हो रही है?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "हाँ बोलिए।"
+  },
+  {
+   "message_id": "message_9c35982aff99e1e4ee85d39f",
+   "role": "agent",
+   "created_timestamp": 1796884181402,
+   "content": "धन्यवाद जी। Aangan Capital के मौजूदा ग्राहकों के लिए पचहत्तर लाख तक का प्री-अप्रूव्ड लोन अगेंस्ट प्रॉपर्टी ऑफ़र है, अभी बस शुरुआती जाँच है। क्या दो मिनट बात हो सकती है?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "हाँ बताइए।"
+  },
+  {
+   "message_id": "message_6512eb476ee391ffd42bd6df",
+   "role": "agent",
+   "created_timestamp": 1796884182820,
+   "content": "ठीक है, तो आपकी प्रॉपर्टी किस तरह की है? घर या फ़्लैट, दुकान या ऑफ़िस, या फ़ैक्ट्री?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "घर है, सिर्फ़ मेरे नाम पर, original papers भी हैं।"
+  },
+  {
+   "message_id": "message_cb705357de02e57657591230",
+   "role": "agent",
+   "created_timestamp": 1796884184295,
+   "content": "जी, धन्यवाद। आपको कितना लोन चाहिए?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "दस लाख।"
+  },
+  {
+   "message_id": "message_507b4af43bf4c8b93870050b",
+   "role": "agent",
+   "created_timestamp": 1796884185594,
+   "content": "दस लाख, जी। आपकी नौकरी है या अपना काम?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "नौकरी है, salary cash में मिलती है।"
+  },
+  {
+   "message_id": "message_d7c3e69bf522b87768c076df",
+   "role": "agent",
+   "created_timestamp": 1796884187119,
+   "content": "माफ़ कीजिए, ये ऑफ़र सिर्फ़ बैंक में आने वाली इनकम के लिए है, इसलिए अभी हम आगे नहीं बढ़ सकते। आपके समय के लिए धन्यवाद।",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "message_id": "message_d96501e49ffe07bc0b20bf1e",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796884187120,
+   "tool_call_id": "chatcmpl-tool-85afcad72c8aa89c",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

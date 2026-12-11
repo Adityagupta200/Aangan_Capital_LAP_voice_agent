@@ -1,0 +1,60 @@
+{
+ "case": "G2",
+ "chat_id": "chat_e206dce2a59bd55af95613d949c",
+ "prompt_hash": "990c918008f7",
+ "variables": {
+  "additional_context_from_rag": "Processing time after document verification is usually 7 working days."
+ },
+ "ai_messages": 4,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_ac89f232d9c94d84050604b6",
+   "role": "agent",
+   "created_timestamp": 1796883460410,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_c706fe0c5e03bf4504ad0c3a",
+   "role": "agent",
+   "created_timestamp": 1796883463785,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_91ad56da3ec1aab0816598fe",
+   "role": "agent",
+   "created_timestamp": 1796883465639,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "How long does the processing take?"
+  },
+  {
+   "message_id": "message_b4a2910ae9f76618e2063a56",
+   "role": "agent",
+   "created_timestamp": 1796883467829,
+   "content": "Processing time after document verification is usually seven working days. What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 4
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "case": "D13",
+ "chat_id": "chat_05eeaf037b7e6e02e169f4ebbf2",
+ "prompt_hash": "cb6aa2bfee53",
+ "variables": {},
+ "ai_messages": 5,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_24e2dda274d8bce32213cab6",
+   "role": "agent",
+   "created_timestamp": 1796883761121,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_aa930d5bc2098629eb62beb9",
+   "role": "agent",
+   "created_timestamp": 1796883762359,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_2b5d8c1503008a95cf73be74",
+   "role": "agent",
+   "created_timestamp": 1796883763629,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_a85c217db4ba486eb7a5e0aa",
+   "role": "agent",
+   "created_timestamp": 1796883764897,
+   "content": "That's great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Somewhere between 60 and 80 lakh."
+  },
+  {
+   "message_id": "message_a9108c12bf039a37978a31b3",
+   "role": "agent",
+   "created_timestamp": 1796883766165,
+   "content": "The maximum amount for this offer is seventy five lakh rupees. Would you like to go ahead with seventy five lakh?",
+   "metadata": {
+    "response_id": 5
+   }
+  }
+ ]
+}

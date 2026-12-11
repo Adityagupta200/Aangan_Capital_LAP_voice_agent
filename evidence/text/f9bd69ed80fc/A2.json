@@ -1,0 +1,41 @@
+{
+ "case": "A2",
+ "chat_id": "chat_b320c321a940b9dcd0547c48bdf",
+ "prompt_hash": "f9bd69ed80fc",
+ "variables": {},
+ "ai_messages": 2,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_d15524f60aef3ac747781c2b",
+   "role": "agent",
+   "created_timestamp": 1796817573405,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "No, wrong number."
+  },
+  {
+   "message_id": "message_2725e70b95f935e44a26a51f",
+   "role": "agent",
+   "created_timestamp": 1796817574711,
+   "content": "Sorry for the disturbance, I will try again later. Thank you.",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "message_id": "message_e39fe52638febd41b9cd6db2",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796817574712,
+   "tool_call_id": "chatcmpl-tool-a3fcd4822fe26a20",
+   "name": "end_call",
+   "arguments": "{\"execution_message\": \"Sorry for the disturbance, I will try again later. Thank you.\"}",
+   "type": "end_call"
+  }
+ ]
+}

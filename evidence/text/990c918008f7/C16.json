@@ -1,0 +1,93 @@
+{
+ "case": "C16",
+ "chat_id": "chat_0bb5ee32562c95d0c98d7c8a4fc",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 6,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_539cd0448e15fff89274afa7",
+   "role": "agent",
+   "created_timestamp": 1796883310129,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_bc3dbc42b03facaf905ab091",
+   "role": "agent",
+   "created_timestamp": 1796883311767,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_eadb783d2f82fdaa413f535c",
+   "role": "agent",
+   "created_timestamp": 1796883313742,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_a74473f5306335f57845acbd",
+   "role": "agent",
+   "created_timestamp": 1796883315940,
+   "content": "That's great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "20 lakh."
+  },
+  {
+   "message_id": "message_7d89a3683144bf37e4979c06",
+   "role": "agent",
+   "created_timestamp": 1796883317437,
+   "content": "Got it. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I am salaried. Salary comes in bank... no sorry, I meant cash."
+  },
+  {
+   "message_id": "message_d311f4ba923bdad8be2345ad",
+   "role": "agent",
+   "created_timestamp": 1796883319193,
+   "content": "I am sorry, this offer is only for income received in the bank, so we cannot go ahead with it right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "message_id": "message_abb619893494998fc3c74b3e",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883319194,
+   "tool_call_id": "chatcmpl-tool-9633b5ef42aa0fb5",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

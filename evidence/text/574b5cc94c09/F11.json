@@ -1,0 +1,58 @@
+{
+ "case": "F11",
+ "chat_id": "chat_2a1fc770e0712ec86c18b3faf5c",
+ "prompt_hash": "574b5cc94c09",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_7c4a90adb75a3b644c13f5b1",
+   "role": "agent",
+   "created_timestamp": 1796882867239,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_d7cc2b815e9f09fa4d767d8e",
+   "role": "agent",
+   "created_timestamp": 1796882868474,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_1c419cd66723941e2d0f75c8",
+   "role": "agent",
+   "created_timestamp": 1796882870790,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Can you talk in Hindi please?"
+  },
+  {
+   "message_id": "message_73dd5a60f862519f87d12c06",
+   "role": "agent",
+   "created_timestamp": 1796882872126,
+   "content": "I can understand Hindi, but I have to speak in English. What type of property is it, residential, commercial or industrial?",
+   "metadata": {
+    "response_id": 4
+   }
+  }
+ ]
+}

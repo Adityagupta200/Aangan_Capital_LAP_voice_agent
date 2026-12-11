@@ -1,0 +1,58 @@
+{
+ "case": "B3",
+ "chat_id": "chat_a28ba2d5855694676be1c38b004",
+ "prompt_hash": "f9bd69ed80fc",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_4765f449f9e9734272cba039",
+   "role": "agent",
+   "created_timestamp": 1796817614269,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_fe7f11b232948f4674e8fe5e",
+   "role": "agent",
+   "created_timestamp": 1796817615703,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_7428eaec02d6511deabb59fc",
+   "role": "agent",
+   "created_timestamp": 1796817616926,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "It is a factory in my name, I run my own business, income comes to my bank, I want 60 lakh for 15 years, worth around 2 crore."
+  },
+  {
+   "message_id": "message_23af48b339743044aa4fb767",
+   "role": "agent",
+   "created_timestamp": 1796817618412,
+   "content": "Got it, thank you. Do you have the original property documents available for verification?",
+   "metadata": {
+    "response_id": 4
+   }
+  }
+ ]
+}

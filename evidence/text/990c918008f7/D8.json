@@ -1,0 +1,71 @@
+{
+ "case": "D8",
+ "chat_id": "chat_194138a9ade00756b49d1184663",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 5,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_faeb4326035bfab4ead4ba58",
+   "role": "agent",
+   "created_timestamp": 1796883362569,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_361da5e0883afe13bd32a957",
+   "role": "agent",
+   "created_timestamp": 1796883364074,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_ad00547d3b957e1e657646af",
+   "role": "agent",
+   "created_timestamp": 1796883366324,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_f59463373648c6ebe5fe999a",
+   "role": "agent",
+   "created_timestamp": 1796883369389,
+   "content": "That's great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "The property is worth 3 crore so I want one crore."
+  },
+  {
+   "message_id": "message_5e13578914b80b3858845b6a",
+   "role": "agent",
+   "created_timestamp": 1796883371872,
+   "content": "I see. The maximum loan amount for this offer is seventy five lakh rupees. Would you like to go ahead with seventy five lakh?",
+   "metadata": {
+    "response_id": 5
+   }
+  }
+ ]
+}

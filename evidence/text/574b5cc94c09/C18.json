@@ -1,0 +1,80 @@
+{
+ "case": "C18",
+ "chat_id": "chat_dec79cb58b9dcb0718e3775e212",
+ "prompt_hash": "574b5cc94c09",
+ "variables": {},
+ "ai_messages": 5,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_0e0bb1eda1b09f40b882e29f",
+   "role": "agent",
+   "created_timestamp": 1796882795631,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_5c5943aae8a0651f93d03ad7",
+   "role": "agent",
+   "created_timestamp": 1796882796848,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_97f32b7f4f252fd1a98ee0a7",
+   "role": "agent",
+   "created_timestamp": 1796882798050,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Commercial office."
+  },
+  {
+   "message_id": "message_4e3358b4b91c7497356a3fec",
+   "role": "agent",
+   "created_timestamp": 1796882799387,
+   "content": "Got it. Is the property in your name alone, or is it joint with someone?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "It is registered in my company's name."
+  },
+  {
+   "message_id": "message_39f81d923a7c8530f1efd2a4",
+   "role": "agent",
+   "created_timestamp": 1796882800831,
+   "content": "I see. I am sorry, this offer is only for properties owned in your name or jointly, so we cannot go ahead with it right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "message_id": "message_0d9321df355677a550f382bd",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796882800832,
+   "tool_call_id": "chatcmpl-tool-a9ac789027ef61ec",
+   "name": "end_call",
+   "arguments": "{\"execution_message\":\"Thank you for your time. Goodbye.\"}",
+   "type": "end_call"
+  }
+ ]
+}

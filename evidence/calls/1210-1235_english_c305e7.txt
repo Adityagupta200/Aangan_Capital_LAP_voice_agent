@@ -1,0 +1,32 @@
+Call ID: call_7bdbb84b8b473f43e42b4c305e7
+Agent: Aangan LAP - English
+Started: 10 Dec 2026 12:35 IST
+Duration: 93 seconds
+Ended by: agent_hangup
+Prompt version: 5ac642a5f9f1
+Cost: $0.21
+Recording: https://dxc03zgurdly9.cloudfront.net/39ac5976ffc93f8c3757c859c20cc27ea634bafaaf70cba12ea880685e567ed6/recording.wav
+Call log: https://dxc03zgurdly9.cloudfront.net/39ac5976ffc93f8c3757c859c20cc27ea634bafaaf70cba12ea880685e567ed6/public.log
+
+Agent: Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?
+Customer: Yes. 
+Agent: Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, 
+Customer: (unintelligible audio)
+Agent: up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?
+Customer: Okay. 
+Agent: Great. What type of property is it? A house or flat, a shop or office, or a factory?
+Customer: Residential house. 
+Agent: A house, okay. Is the property in your name alone, or is it joint with someone?
+Customer: Only mine. 
+Agent: Got it. Do you have the original property documents available for verification?
+Customer: Yes. 
+Agent: Perfect. How much loan amount are you looking for?
+Customer: Eighty lakhs. 
+Agent: So, the maximum for this offer is seventy five lakh rupees. Would you like to go ahead with seventy five lakh?
+Customer: Okay. Seventy five. 
+Agent: Noted. Are you salaried or self-employed?
+Customer: I run shop. 
+Agent: A shop, okay. Is your income received in your bank account or in cash?
+Customer: Mostly cash, actually. 
+Agent: I am sorry, this offer is only for income received in the bank, so we cannot go ahead with it right now. Thank you for your time.
+[tool: end_call]

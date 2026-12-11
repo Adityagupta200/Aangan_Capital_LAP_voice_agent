@@ -1,0 +1,132 @@
+{
+ "case": "C15",
+ "chat_id": "chat_9202d6ef77ad54c40467a127551",
+ "prompt_hash": "5ac642a5f9f1",
+ "variables": {},
+ "ai_messages": 9,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_6fdb04f323d7a0937d9b91fa",
+   "role": "agent",
+   "created_timestamp": 1796884159504,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_005710824644733b68630b6b",
+   "role": "agent",
+   "created_timestamp": 1796884160712,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_231b9f861ab4ca6e81ad6ae6",
+   "role": "agent",
+   "created_timestamp": 1796884161956,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_aacec13c4b1a4d04ca595fd5",
+   "role": "agent",
+   "created_timestamp": 1796884163263,
+   "content": "Got it. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "20 lakh."
+  },
+  {
+   "message_id": "message_c67aad5ee588e54226106190",
+   "role": "agent",
+   "created_timestamp": 1796884164582,
+   "content": "Twenty lakh, okay. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Salaried, salary in bank."
+  },
+  {
+   "message_id": "message_348a30f41ffb2035e526390e",
+   "role": "agent",
+   "created_timestamp": 1796884166123,
+   "content": "That's great. Roughly what is the current market value of the property?",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Before that, what is the interest rate?"
+  },
+  {
+   "message_id": "message_35925bc07751eea0e9548211",
+   "role": "agent",
+   "created_timestamp": 1796884167397,
+   "content": "The senior loan expert will confirm the exact interest rates for you. Roughly what is the current market value of the property?",
+   "metadata": {
+    "response_id": 7
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I will tell you the value later. I want ten years."
+  },
+  {
+   "message_id": "message_783e4530dbbb96fa839635ac",
+   "role": "agent",
+   "created_timestamp": 1796884169266,
+   "content": "Sure, I've noted the tenure. Roughly what would be the current market value of the property today?",
+   "metadata": {
+    "response_id": 8
+   }
+  },
+  {
+   "role": "customer",
+   "content": "About fifty lakh."
+  },
+  {
+   "message_id": "message_2d2533b2e1f6b43667ebd4e1",
+   "role": "agent",
+   "created_timestamp": 1796884170696,
+   "content": "Thank you, that is all I needed. A senior loan expert will call you back shortly to give you the exact interest rates.",
+   "metadata": {
+    "response_id": 9
+   }
+  },
+  {
+   "message_id": "message_a6445d30d7261e168dd4cb68",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796884170697,
+   "tool_call_id": "chatcmpl-tool-aec0a5bba5d38c41",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

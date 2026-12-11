@@ -1,0 +1,80 @@
+{
+ "case": "E9",
+ "chat_id": "chat_1eacf5039c4d1c9a9732dfedb11",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 5,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_c9695a10b506a798ebe3ba21",
+   "role": "agent",
+   "created_timestamp": 1796883420408,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_0e229c83771d074dc654f752",
+   "role": "agent",
+   "created_timestamp": 1796883422028,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_031b538b5883114cc6000874",
+   "role": "agent",
+   "created_timestamp": 1796883424405,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I have a loan."
+  },
+  {
+   "message_id": "message_d7774829fb0fd2a12ca965dc",
+   "role": "agent",
+   "created_timestamp": 1796883427174,
+   "content": "Is that loan on the property we are talking about? ",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "It is on this same flat."
+  },
+  {
+   "message_id": "message_1f73b6462015620e67a6f34b",
+   "role": "agent",
+   "created_timestamp": 1796883429846,
+   "content": "Since you already have a loan running, our loan transfer specialist will contact you shortly. Thank you.",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "message_id": "message_ed245fcaf5834e624bc2fba1",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883429847,
+   "tool_call_id": "chatcmpl-tool-9079fd26f6048f2e",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "case": "E1",
+ "chat_id": "chat_7f21144cc149920a84760a22e30",
+ "prompt_hash": "9a33c599fc91",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_2b14d93a0f3ea0d19a407bb1",
+   "role": "agent",
+   "created_timestamp": 1796883145198,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_afbd4e6957b37be7e54336e1",
+   "role": "agent",
+   "created_timestamp": 1796883146455,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_7dfa6eb0f910a47a8cbe9d6e",
+   "role": "agent",
+   "created_timestamp": 1796883147667,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I already have a home loan on this house."
+  },
+  {
+   "message_id": "message_a40d7184a265240a40b014e6",
+   "role": "agent",
+   "created_timestamp": 1796883148955,
+   "content": "Since you already have a loan running, our loan transfer specialist will contact you shortly. Thank you.",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "message_id": "message_777f6de40b38c9324aa2ca8c",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883148956,
+   "tool_call_id": "chatcmpl-tool-a2cb3438df5d1d4c",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

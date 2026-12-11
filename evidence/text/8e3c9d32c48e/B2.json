@@ -1,0 +1,160 @@
+{
+ "case": "B2",
+ "chat_id": "chat_136f661e2d45be54ce734568006",
+ "prompt_hash": "8e3c9d32c48e",
+ "variables": {
+  "language_to_speak": "Hindi"
+ },
+ "ai_messages": 11,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_076d767ff853b14bc8469db6",
+   "role": "agent",
+   "created_timestamp": 1796883008646,
+   "content": "नमस्ते, मैं Aangan Capital से Riya बोल रही हूँ। क्या मेरी बात Rohan Mehta जी से हो रही है?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "हाँ, मैं रोहन ही बोल रहा हूँ।"
+  },
+  {
+   "message_id": "message_614c8e16ac9905530cbae7b8",
+   "role": "agent",
+   "created_timestamp": 1796883010383,
+   "content": "धन्यवाद जी। Aangan Capital के पास अपने मौजूदा ग्राहकों के लिए पचहत्तर लाख रुपये तक का प्री-अप्रूव्ड लोन अगेंस्ट प्रॉपर्टी ऑफ़र है। अभी बस शुरुआती जाँच है, कुछ फ़ाइनल नहीं है। क्या दो मिनट बात हो सकती है?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "हाँ बताइए।"
+  },
+  {
+   "message_id": "message_61dacb19c7eae8804baf1250",
+   "role": "agent",
+   "created_timestamp": 1796883011714,
+   "content": "ठीक है, तो आपकी प्रॉपर्टी किस तरह की है? घर या फ़्लैट, दुकान या ऑफ़िस, या फ़ैक्ट्री?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "मेरी एक दुकान है।"
+  },
+  {
+   "message_id": "message_a3770b865d40485a397fa4a7",
+   "role": "agent",
+   "created_timestamp": 1796883013035,
+   "content": "दुकान, ठीक है। ये प्रॉपर्टी सिर्फ़ आपके नाम पर है, या किसी के साथ जॉइंट है?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "भाई के साथ joint है।"
+  },
+  {
+   "message_id": "message_a12419696ace09c0835b98ca",
+   "role": "agent",
+   "created_timestamp": 1796883014321,
+   "content": "ठीक है। क्या वेरिफ़िकेशन के लिए प्रॉपर्टी के ओरिजिनल पेपर्स मिल जाएँगे?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "हाँ, original papers हैं।"
+  },
+  {
+   "message_id": "message_1098ee70275a5eb3a583d160",
+   "role": "agent",
+   "created_timestamp": 1796883015595,
+   "content": "बहुत अच्छा। आपको कितना लोन चाहिए?",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "चालीस लाख चाहिए।"
+  },
+  {
+   "message_id": "message_b99097db87e8a689ac20a07d",
+   "role": "agent",
+   "created_timestamp": 1796883016876,
+   "content": "ठीक है। आपकी नौकरी है या अपना काम?",
+   "metadata": {
+    "response_id": 7
+   }
+  },
+  {
+   "role": "customer",
+   "content": "अपना business है।"
+  },
+  {
+   "message_id": "message_34db5ae2c87e45f5fa82eacd",
+   "role": "agent",
+   "created_timestamp": 1796883018184,
+   "content": "ठीक है। आपकी इनकम बैंक में आती है या कैश में?",
+   "metadata": {
+    "response_id": 8
+   }
+  },
+  {
+   "role": "customer",
+   "content": "पैसा bank में आता है।"
+  },
+  {
+   "message_id": "message_eb9aaca46d3655bb5dd65ed6",
+   "role": "agent",
+   "created_timestamp": 1796883019542,
+   "content": "ठीक है। आज के हिसाब से प्रॉपर्टी की कीमत लगभग कितनी होगी?",
+   "metadata": {
+    "response_id": 9
+   }
+  },
+  {
+   "role": "customer",
+   "content": "करीब एक करोड़ की होगी।"
+  },
+  {
+   "message_id": "message_5c85027cd9c03817f9abf8fc",
+   "role": "agent",
+   "created_timestamp": 1796883020805,
+   "content": "ठीक है। लोन कितने साल में चुकाना ठीक रहेगा?",
+   "metadata": {
+    "response_id": 10
+   }
+  },
+  {
+   "role": "customer",
+   "content": "बारह साल।"
+  },
+  {
+   "message_id": "message_1c32a14d2fefafa8269f5f47",
+   "role": "agent",
+   "created_timestamp": 1796883022234,
+   "content": "धन्यवाद जी, मुझे जितनी जानकारी चाहिए थी, मिल गई। हमारे सीनियर लोन एक्सपर्ट आपको जल्द ही कॉल करके सही इंटरेस्ट रेट बताएँगे।",
+   "metadata": {
+    "response_id": 11
+   }
+  },
+  {
+   "message_id": "message_e3c3984d76a086eb61db36a5",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883022235,
+   "tool_call_id": "chatcmpl-tool-aef3112a5cc742b8",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

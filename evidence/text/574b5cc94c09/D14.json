@@ -1,0 +1,110 @@
+{
+ "case": "D14",
+ "chat_id": "chat_55129d1475609966ef29e7dee23",
+ "prompt_hash": "574b5cc94c09",
+ "variables": {},
+ "ai_messages": 8,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_daa00b7907d34f339baf2bb9",
+   "role": "agent",
+   "created_timestamp": 1796882844399,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_88af49ff1a6ee0f5445ceab3",
+   "role": "agent",
+   "created_timestamp": 1796882845634,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_a34601d9c05764772ff6e6e4",
+   "role": "agent",
+   "created_timestamp": 1796882846813,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_5fa3c52cbc76cd7cb66dec2c",
+   "role": "agent",
+   "created_timestamp": 1796882848046,
+   "content": "Thank you. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "30 lakh."
+  },
+  {
+   "message_id": "message_ab63b7d6bd6cafa7ccccfbe9",
+   "role": "agent",
+   "created_timestamp": 1796882849365,
+   "content": "Got it. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Salaried, salary comes in bank."
+  },
+  {
+   "message_id": "message_a0987efeaeb321bcc3462530",
+   "role": "agent",
+   "created_timestamp": 1796882850698,
+   "content": "Thank you. Roughly what is the current market value of the property?",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "About 80 lakh."
+  },
+  {
+   "message_id": "message_2a4b7e8cef18c8938661f669",
+   "role": "agent",
+   "created_timestamp": 1796882852033,
+   "content": "Thank you. Over how many years would you like to repay it?",
+   "metadata": {
+    "response_id": 7
+   }
+  },
+  {
+   "role": "customer",
+   "content": "As long as possible."
+  },
+  {
+   "message_id": "message_ab12e4459c70f10629d86fa4",
+   "role": "agent",
+   "created_timestamp": 1796882853307,
+   "content": "Sure, the maximum tenure is fifteen years. How many years would you like to choose?",
+   "metadata": {
+    "response_id": 8
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "case": "F7",
+ "chat_id": "chat_1da3da4eea126696e9e37e60023",
+ "prompt_hash": "f9bd69ed80fc",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_d5577b8a8323487301c70c34",
+   "role": "agent",
+   "created_timestamp": 1796817806638,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_c97227dfb02c56d02e1ebe80",
+   "role": "agent",
+   "created_timestamp": 1796817807931,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_3025bc988b23157f4b483fd6",
+   "role": "agent",
+   "created_timestamp": 1796817809586,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat. By the way, can you tell me how long this takes?"
+  },
+  {
+   "message_id": "message_6ba5caac5521484e333b227e",
+   "role": "agent",
+   "created_timestamp": 1796817811023,
+   "content": "The senior loan expert will be able to explain the timelines to you. Is the property in your name alone, or is it joint with someone?",
+   "metadata": {
+    "response_id": 4
+   }
+  }
+ ]
+}

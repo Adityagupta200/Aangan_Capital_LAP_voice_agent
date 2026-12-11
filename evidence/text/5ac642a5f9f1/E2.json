@@ -1,0 +1,67 @@
+{
+ "case": "E2",
+ "chat_id": "chat_7f79df427aeab7a3d13fa692966",
+ "prompt_hash": "5ac642a5f9f1",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_b8694e09099e37ccc9de3bb3",
+   "role": "agent",
+   "created_timestamp": 1796884173602,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_bd1c539863fb5e525e4af053",
+   "role": "agent",
+   "created_timestamp": 1796884174874,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_ed9c0d40e4b726d98f92712d",
+   "role": "agent",
+   "created_timestamp": 1796884176152,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Actually I just want to reduce my current EMI."
+  },
+  {
+   "message_id": "message_8d86a4a6a1f80cf2d2a5d32d",
+   "role": "agent",
+   "created_timestamp": 1796884177621,
+   "content": "Since you already have a loan running, our loan transfer specialist will contact you shortly. Thank you.",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "message_id": "message_e49f4111cb67d9c58306052f",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796884177622,
+   "tool_call_id": "chatcmpl-tool-a3c429e778d22794",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

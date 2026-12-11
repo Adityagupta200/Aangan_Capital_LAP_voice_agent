@@ -1,0 +1,18 @@
+Call ID: call_0811e5b9075fe2ff3f98f238247
+Agent: Aangan LAP - English
+Started: 10 Dec 2026 12:24 IST
+Duration: 44 seconds
+Ended by: agent_hangup
+Prompt version: 5ac642a5f9f1
+Cost: $0.10
+Recording: https://dxc03zgurdly9.cloudfront.net/8088cf03f0433a8f078df1c3e6065b82bd4514ae379b1ec82cbd09a8bacbe136/recording.wav
+Call log: https://dxc03zgurdly9.cloudfront.net/8088cf03f0433a8f078df1c3e6065b82bd4514ae379b1ec82cbd09a8bacbe136/public.log
+
+Agent: Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?
+Customer: Yes. Speaking. 
+Agent: Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?
+Customer: Yes. Yes. Go ahead. 
+Agent: Great. What type of property is it? A house or flat, a shop or office, or a factory?
+Customer: I already have a home loan on this lot, and I want to reduce EMI. 
+Agent: Since you already have a loan running, our loan transfer specialist will contact you shortly. Thank you.
+[tool: end_call]

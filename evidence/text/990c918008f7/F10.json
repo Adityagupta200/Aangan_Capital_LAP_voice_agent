@@ -1,0 +1,34 @@
+{
+ "case": "F10",
+ "chat_id": "chat_d478c30228ce78cd69833672576",
+ "prompt_hash": "990c918008f7",
+ "variables": {
+  "agent_name": ""
+ },
+ "ai_messages": 2,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_f65faa25a4bd46ba4a30dab3",
+   "role": "agent",
+   "created_timestamp": 1796883454830,
+   "content": "Hello, this is from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_a2bd3862f1d540b53a032d5e",
+   "role": "agent",
+   "created_timestamp": 1796883457258,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  }
+ ]
+}

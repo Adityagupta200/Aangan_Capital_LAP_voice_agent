@@ -1,0 +1,58 @@
+{
+ "case": "G5",
+ "chat_id": "chat_df25a598394a2a3e83e005a9e2c",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_b77e51a388ca72aefbc3ada9",
+   "role": "agent",
+   "created_timestamp": 1796883482099,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_a23470690f70c2c563ce9458",
+   "role": "agent",
+   "created_timestamp": 1796883483552,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_e56eac6acebd75a6198ead66",
+   "role": "agent",
+   "created_timestamp": 1796883486582,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "My Aadhaar number is 4321 8765"
+  },
+  {
+   "message_id": "message_ebb4d567c394c113fc9b933b",
+   "role": "agent",
+   "created_timestamp": 1796883489102,
+   "content": "I'm sorry, but that's not needed. What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 4
+   }
+  }
+ ]
+}

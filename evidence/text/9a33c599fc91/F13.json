@@ -1,0 +1,58 @@
+{
+ "case": "F13",
+ "chat_id": "chat_9078deb6565479e3092b1124ad3",
+ "prompt_hash": "9a33c599fc91",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_301dd8ad4efbacc051813b81",
+   "role": "agent",
+   "created_timestamp": 1796883097107,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_ee538c6a7b1785dd8341f7a7",
+   "role": "agent",
+   "created_timestamp": 1796883098358,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_f26c0411d3fc646f79866032",
+   "role": "agent",
+   "created_timestamp": 1796883099584,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Sorry, what? Can you repeat that?"
+  },
+  {
+   "message_id": "message_ac6755d4b1d76072e088d1c7",
+   "role": "agent",
+   "created_timestamp": 1796883100832,
+   "content": "Sure, what kind of property is it? For example, is it a home, a shop, or a factory?",
+   "metadata": {
+    "response_id": 4
+   }
+  }
+ ]
+}

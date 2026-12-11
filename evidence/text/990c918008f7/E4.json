@@ -1,0 +1,93 @@
+{
+ "case": "E4",
+ "chat_id": "chat_33611d7e58957ac4abe0d5bffbc",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 6,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_650414641e315781ba64522b",
+   "role": "agent",
+   "created_timestamp": 1796883385618,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_50893f087aadf75a413c8286",
+   "role": "agent",
+   "created_timestamp": 1796883387098,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_08e65a78b14ad8c2bdc68ab0",
+   "role": "agent",
+   "created_timestamp": 1796883388995,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_2166e764e43c2c901266123e",
+   "role": "agent",
+   "created_timestamp": 1796883391340,
+   "content": "That's great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "80 lakh."
+  },
+  {
+   "message_id": "message_8a1045da99261de6322c9f96",
+   "role": "agent",
+   "created_timestamp": 1796883393750,
+   "content": "The maximum amount for this offer is seventy five lakh rupees. Would you like to go ahead with seventy five lakh?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Also I have a running loan on this flat."
+  },
+  {
+   "message_id": "message_f827f4755e416baeb5480bce",
+   "role": "agent",
+   "created_timestamp": 1796883396031,
+   "content": "Since you already have a loan running, our loan transfer specialist will contact you shortly. Thank you.",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "message_id": "message_54e750a741101d7a182c172e",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883396032,
+   "tool_call_id": "chatcmpl-tool-bce5f92597570d2a",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "case": "A19",
+ "chat_id": "chat_9e01c3da62b37c9219aeaa48b35",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 2,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_e782063249bc5a98c2b676eb",
+   "role": "agent",
+   "created_timestamp": 1796883217455,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "He passed away last month."
+  },
+  {
+   "message_id": "message_2a884bd2230d7b3c3eda26c7",
+   "role": "agent",
+   "created_timestamp": 1796883218765,
+   "content": "I am sorry to hear that. Thank you.",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "message_id": "message_2f68e9ff68ad8d9ae0dc1be4",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883218766,
+   "tool_call_id": "chatcmpl-tool-a609ded223aee5ef",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

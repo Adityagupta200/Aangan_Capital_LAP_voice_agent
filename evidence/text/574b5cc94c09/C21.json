@@ -1,0 +1,84 @@
+{
+ "case": "C21",
+ "chat_id": "chat_0403d204def420aeaebfeda83fa",
+ "prompt_hash": "574b5cc94c09",
+ "variables": {},
+ "ai_messages": 6,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_052411ebadf95aa748f1449c",
+   "role": "agent",
+   "created_timestamp": 1796882820622,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_c433c647d917ce23b1c7c85e",
+   "role": "agent",
+   "created_timestamp": 1796882821851,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_083d412d56d8d86041e120ae",
+   "role": "agent",
+   "created_timestamp": 1796882823063,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_3603365a6094c1ea034cbe58",
+   "role": "agent",
+   "created_timestamp": 1796882824295,
+   "content": "Thank you. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "30 lakh."
+  },
+  {
+   "message_id": "message_d539359253be080886122dc4",
+   "role": "agent",
+   "created_timestamp": 1796882825642,
+   "content": "Got it. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I get rent from two shops."
+  },
+  {
+   "message_id": "message_3ca91bc794d987fa70abea7f",
+   "role": "agent",
+   "created_timestamp": 1796882826906,
+   "content": "I see. Is your income received in your bank account or in cash?",
+   "metadata": {
+    "response_id": 6
+   }
+  }
+ ]
+}

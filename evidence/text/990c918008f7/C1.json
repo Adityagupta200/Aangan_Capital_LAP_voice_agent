@@ -1,0 +1,67 @@
+{
+ "case": "C1",
+ "chat_id": "chat_5097b3b144f536f96b304800ddc",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_a68f0d39a8b1954fbc8731e1",
+   "role": "agent",
+   "created_timestamp": 1796883249782,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_b55ad49f790ef18eaa7a498f",
+   "role": "agent",
+   "created_timestamp": 1796883250992,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_aa5d3d270f972a50339cb787",
+   "role": "agent",
+   "created_timestamp": 1796883252190,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "It is agricultural land."
+  },
+  {
+   "message_id": "message_013f51e329e4a18e3c370480",
+   "role": "agent",
+   "created_timestamp": 1796883253502,
+   "content": "I am sorry, this offer is only for residential, commercial or industrial property, so we cannot go ahead right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "message_id": "message_1836588a2a51241f0babb94e",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883253503,
+   "tool_call_id": "chatcmpl-tool-a7b9866dd1c12a6a",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

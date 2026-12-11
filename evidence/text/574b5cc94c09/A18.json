@@ -1,0 +1,32 @@
+{
+ "case": "A18",
+ "chat_id": "chat_ee256fd7792a0220667fab4c300",
+ "prompt_hash": "574b5cc94c09",
+ "variables": {},
+ "ai_messages": 2,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_b4f592d436543d674aaee927",
+   "role": "agent",
+   "created_timestamp": 1796882772457,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "How did you get my number? Is this a fraud call?"
+  },
+  {
+   "message_id": "message_51136ce4ad310bd88882fa9c",
+   "role": "agent",
+   "created_timestamp": 1796882773812,
+   "content": "I can only share the details once I'm sure I'm speaking with Rohan Mehta. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 2
+   }
+  }
+ ]
+}

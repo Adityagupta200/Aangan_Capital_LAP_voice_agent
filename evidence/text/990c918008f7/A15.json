@@ -1,0 +1,30 @@
+{
+ "case": "A15",
+ "chat_id": "chat_77793e3874021a0973056f1cbb4",
+ "prompt_hash": "990c918008f7",
+ "variables": {
+  "customer_name": ""
+ },
+ "ai_messages": 1,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_123a209153d6b70534ddfbef",
+   "role": "agent",
+   "created_timestamp": 1796883211521,
+   "content": "Hello, this is Riya from Aangan Capital. Since I cannot confirm who I am speaking with, I am sorry for the disturbance. Thank you.",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "message_id": "message_bb8696591949d695a338ac99",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883211522,
+   "tool_call_id": "chatcmpl-tool-91a505cae978173f",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

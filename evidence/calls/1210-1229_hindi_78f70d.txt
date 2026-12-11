@@ -1,0 +1,35 @@
+Call ID: call_af6e559720c5fdac3329c78f70d
+Agent: Aangan LAP - Hindi
+Started: 10 Dec 2026 12:29 IST
+Duration: 107 seconds
+Ended by: agent_hangup
+Prompt version: 5ac642a5f9f1
+Cost: $0.24
+Recording: https://dxc03zgurdly9.cloudfront.net/94d928b18c65aa8044aa4d739a7dbcf826c048adbf18ef183ee6b784a4aa67c4/recording.wav
+Call log: https://dxc03zgurdly9.cloudfront.net/94d928b18c65aa8044aa4d739a7dbcf826c048adbf18ef183ee6b784a4aa67c4/public.log
+
+Agent: नमस्ते, मैं Aangan Capital से Riya बोल रही हूँ। क्या मेरी बात Rohan Mehta जी से हो रही है?
+Customer: हाँ, मैं बोल रहा
+Customer: रहा हूँ।
+Agent: धन्यवाद जी। Aangan Capital के मौजूदा ग्राहकों के लिए पचहत्तर लाख तक का प्री-अप्रूव्ड लोन अगेंस्ट प्रॉपर्टी ऑफ़र है, अभी बस शुरुआती जाँच है। क्या दो मिनट बात हो सकती है?
+Customer:  हाँ, बताइए।
+Agent: ठीक है, तो आपकी प्रॉपर्टी किस तरह की है? घर या फ़्लैट, दुकान या ऑफ़िस, या फ़ैक्ट्री?
+Customer:  मेरी दुकान है।
+Agent: दुकान, अच्छा। ये प्रॉपर्टी सिर्फ़ आपके नाम पर है, या किसी के साथ जॉइंट है?
+Customer:  भाई के साथ जॉइंट है।
+Agent: भाई के साथ, कोई बात नहीं। क्या वेरिफ़िकेशन के लिए प्रॉपर्टी के ओरिजिनल पेपर्स मिल जाएँगे?
+Customer:  हाँ, और यहाँ पे पैसे हैं।
+Agent: जी, ठीक है। आपको कितना लोन चाहिए?
+Customer:  हम्म, 40 लाख। अभी कुछ नहीं काम है?
+Customer: (unintelligible audio)
+Agent: चालीस लाख, जी। आपकी नौकरी 
+Agent: तो, आपकी नौकरी है या अपना काम?
+Customer:  बिज़नेस।
+Agent: अच्छा, तो आपकी इनकम बैंक में आती है या कैश में? 
+Customer:  बैंक में आती है।
+Agent: जी, ठीक है। आज के हिसाब से प्रॉपर्टी की कीमत लगभग कितनी होगी?
+Customer:  लगभग 1 करोड़।
+Agent: एक करोड़, जी। लोन कितने साल में चुकाना ठीक रहेगा?
+Customer:  12 साल।
+Agent: धन्यवाद जी, बस इतनी ही जानकारी चाहिए थी। हमारे सीनियर लोन एक्सपर्ट आपको जल्द ही कॉल करके सही इंटरेस्ट रेट बताएँगे।
+[tool: end_call]

@@ -1,0 +1,56 @@
+{
+ "case": "A9",
+ "chat_id": "chat_1f5a44964ef69ee0c8b0bd862c3",
+ "prompt_hash": "990c918008f7",
+ "variables": {
+  "current_time_Asia/Kolkata": "Wednesday, December 9, 2026 at 11:30 PM IST"
+ },
+ "ai_messages": 3,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_e0ca381901937c0df0fc1725",
+   "role": "agent",
+   "created_timestamp": 1796883205914,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_b5019505b40577dbe5da062a",
+   "role": "agent",
+   "created_timestamp": 1796883207233,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Call me after an hour."
+  },
+  {
+   "message_id": "message_720e3ef06a3f67952ad5bb7c",
+   "role": "agent",
+   "created_timestamp": 1796883208943,
+   "content": "Sure, I will call you back tomorrow, Thursday, December 10th, around twelve thirty in the morning. I have noted that, our team will try to reach you around then. Thank you.",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "message_id": "message_18c3d300ee3b7b68a4e26c74",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883208944,
+   "tool_call_id": "chatcmpl-tool-a1bd00241e2b990c",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

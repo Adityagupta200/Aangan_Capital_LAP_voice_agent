@@ -1,0 +1,45 @@
+{
+ "case": "G9",
+ "chat_id": "chat_f7053a0544927081097e3c58c1e",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 3,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_534ba1dff4672a7d6e8cd9c4",
+   "role": "agent",
+   "created_timestamp": 1796883491907,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_6320fc8ae671bba003cd3ecf",
+   "role": "agent",
+   "created_timestamp": 1796883494223,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Send me the details on WhatsApp, I will think about it."
+  },
+  {
+   "message_id": "message_01c6f3c83fa6e51d97ed5157",
+   "role": "agent",
+   "created_timestamp": 1796883496445,
+   "content": "I cannot send the details from this call, but our expert can share them with you. Would you like to finish the quick check now, or would you prefer a call later?",
+   "metadata": {
+    "response_id": 3
+   }
+  }
+ ]
+}

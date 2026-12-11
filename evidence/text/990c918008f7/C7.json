@@ -1,0 +1,93 @@
+{
+ "case": "C7",
+ "chat_id": "chat_caec20211abdd154205f026db8e",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 6,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_c80cf4b4367929e8d04bc3be",
+   "role": "agent",
+   "created_timestamp": 1796883263229,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_95f390e4b3a8379b1f008fab",
+   "role": "agent",
+   "created_timestamp": 1796883264455,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_b1a7a0f7fb2d18aa999a4c39",
+   "role": "agent",
+   "created_timestamp": 1796883265692,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential house."
+  },
+  {
+   "message_id": "message_74a3401abb9b7e33d048dbb9",
+   "role": "agent",
+   "created_timestamp": 1796883266877,
+   "content": "Got it. Is the property in your name alone, or is it joint with someone?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "It is only in my father's name."
+  },
+  {
+   "message_id": "message_7880beb42c2a74da7ae14eab",
+   "role": "agent",
+   "created_timestamp": 1796883268186,
+   "content": "I see. Are you also an owner of the property?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "No, I am not an owner."
+  },
+  {
+   "message_id": "message_cb84f1bd264464d98322954b",
+   "role": "agent",
+   "created_timestamp": 1796883269500,
+   "content": "I am sorry, this offer is only for properties where you are an owner, so we cannot go ahead with it right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "message_id": "message_29f9aca57025a163613ca8a1",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883269501,
+   "tool_call_id": "chatcmpl-tool-84d827ecfda97a33",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

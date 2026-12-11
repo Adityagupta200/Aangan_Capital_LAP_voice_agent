@@ -1,0 +1,54 @@
+{
+ "case": "A5",
+ "chat_id": "chat_62f2a7e68e56eae261baa2716a5",
+ "prompt_hash": "f9bd69ed80fc",
+ "variables": {},
+ "ai_messages": 3,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_c68ab694987b44375faf49c0",
+   "role": "agent",
+   "created_timestamp": 1796817585838,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Who is this? Tell me the offer first, then I will tell you who I am."
+  },
+  {
+   "message_id": "message_42d9a9de452c2c09dc0b5e84",
+   "role": "agent",
+   "created_timestamp": 1796817587226,
+   "content": "I can only share the details once I am sure I am speaking with Rohan Mehta. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "No, offer first."
+  },
+  {
+   "message_id": "message_c9d840728d52d08eff93e00c",
+   "role": "agent",
+   "created_timestamp": 1796817588614,
+   "content": "I'm sorry, but I can't share any details until I've confirmed I'm speaking with Rohan Mehta. Thank you for your time.",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "message_id": "message_a8f546dcc255055319b4ab45",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796817588615,
+   "tool_call_id": "chatcmpl-tool-8d40d2c939558f85",
+   "name": "end_call",
+   "arguments": "{\"execution_message\": \"Thank you for your time.\"}",
+   "type": "end_call"
+  }
+ ]
+}

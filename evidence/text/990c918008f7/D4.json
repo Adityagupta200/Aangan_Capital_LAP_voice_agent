@@ -1,0 +1,84 @@
+{
+ "case": "D4",
+ "chat_id": "chat_5b9d317be6e4c9af7dbd2b55dcd",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 6,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_50221d85fd1f916cd22d9f3f",
+   "role": "agent",
+   "created_timestamp": 1796883347946,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_2c55d913b638aa75b327f77c",
+   "role": "agent",
+   "created_timestamp": 1796883349504,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_345ab45e7066c80fe4ad1bfb",
+   "role": "agent",
+   "created_timestamp": 1796883352611,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_b45c1373dc5924d1fe33ee6d",
+   "role": "agent",
+   "created_timestamp": 1796883355179,
+   "content": "Got it. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "80 lakh."
+  },
+  {
+   "message_id": "message_851dadcf3814a957add4e283",
+   "role": "agent",
+   "created_timestamp": 1796883357341,
+   "content": "The maximum amount for this offer is seventy five lakh rupees. Would you like to go ahead with seventy five lakh?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Then make it 70 lakh."
+  },
+  {
+   "message_id": "message_446f216b48b57cb09e539349",
+   "role": "agent",
+   "created_timestamp": 1796883359653,
+   "content": "Seventy lakh, got it. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 6
+   }
+  }
+ ]
+}

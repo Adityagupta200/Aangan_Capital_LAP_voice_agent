@@ -1,0 +1,67 @@
+{
+ "case": "A7",
+ "chat_id": "chat_41e2d13498f4c3a32ad1e48b7d0",
+ "prompt_hash": "cb6aa2bfee53",
+ "variables": {},
+ "ai_messages": 4,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_1bea5ce71eec7ac7025afb69",
+   "role": "agent",
+   "created_timestamp": 1796883734693,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_a30b033ab9159e4df5b4072d",
+   "role": "agent",
+   "created_timestamp": 1796883735869,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I am busy right now."
+  },
+  {
+   "message_id": "message_47ecebc36f5ba12471be72a4",
+   "role": "agent",
+   "created_timestamp": 1796883737178,
+   "content": "No problem. What time would suit you?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Call me at 6 pm."
+  },
+  {
+   "message_id": "message_755099f16842e65f9bce71b3",
+   "role": "agent",
+   "created_timestamp": 1796883738572,
+   "content": "Sure, today, Thursday December 10, around 6 in the evening. I have noted that, our team will try to reach you around then. Thank you.",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "message_id": "message_76f8be6f3763b8497dcb552a",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883738573,
+   "tool_call_id": "chatcmpl-tool-8537f5374e2e50c1",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

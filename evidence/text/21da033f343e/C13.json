@@ -1,0 +1,119 @@
+{
+ "case": "C13",
+ "chat_id": "chat_4bb22a1f8e47ba2caede5d7f3aa",
+ "prompt_hash": "21da033f343e",
+ "variables": {},
+ "ai_messages": 8,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_f830063f3adf58c134f8b52c",
+   "role": "agent",
+   "created_timestamp": 1796883525075,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_d3591a7be88e15e78336210e",
+   "role": "agent",
+   "created_timestamp": 1796883528168,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_3fe43f5cbdc93fd25f3c7afd",
+   "role": "agent",
+   "created_timestamp": 1796883531084,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat, only in my name, and I have the original papers."
+  },
+  {
+   "message_id": "message_bff8543ade935026a3e3ce1c",
+   "role": "agent",
+   "created_timestamp": 1796883533312,
+   "content": "That's great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "20 lakh."
+  },
+  {
+   "message_id": "message_bacc9eaa5db2f257c8414c7f",
+   "role": "agent",
+   "created_timestamp": 1796883535351,
+   "content": "Twenty lakh, got it. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I am self-employed, income is half cash half bank."
+  },
+  {
+   "message_id": "message_c3d6599b62129977fe5fc7b2",
+   "role": "agent",
+   "created_timestamp": 1796883537586,
+   "content": "For this loan, does your main income come into your bank account? ",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I don't know."
+  },
+  {
+   "message_id": "message_8323b0bfc0b5973c99c68f11",
+   "role": "agent",
+   "created_timestamp": 1796883539762,
+   "content": "No problem. Do you usually receive the majority of your earnings through bank transfers or cheques?",
+   "metadata": {
+    "response_id": 7
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Can't say."
+  },
+  {
+   "message_id": "message_5f7632947c3a85ceae25b343",
+   "role": "agent",
+   "created_timestamp": 1796883542928,
+   "content": "I understand. Since I couldn't get a clear answer on that, I won't be able to take this forward right now. Thank you for your time.",
+   "metadata": {
+    "response_id": 8
+   }
+  },
+  {
+   "message_id": "message_d1fcc4919503c444e31c82f7",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883542929,
+   "tool_call_id": "chatcmpl-tool-b09889a8635ee448",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

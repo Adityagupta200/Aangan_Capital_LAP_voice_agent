@@ -1,0 +1,39 @@
+Call ID: call_43a80dd2ee27ef120fcdeb19bc0
+Agent: Aangan LAP - English
+Started: 10 Dec 2026 12:27 IST
+Duration: 121 seconds
+Ended by: agent_hangup
+Prompt version: 5ac642a5f9f1
+Cost: $0.27
+Recording: https://dxc03zgurdly9.cloudfront.net/1226fd2c69801317dbe3c4a67de3db227d5daeadbabd9b93bddd9ac450515391/recording.wav
+Call log: https://dxc03zgurdly9.cloudfront.net/1226fd2c69801317dbe3c4a67de3db227d5daeadbabd9b93bddd9ac450515391/public.log
+
+Agent: Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?
+Customer: Speaking. 
+Agent: Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?
+Customer: Sure. 
+Agent: Great. What type of property is it? A house or flat, a shop or office, or a factory?
+Customer: It's black. 
+Agent: I'm sorry, I didn't quite catch that. Is it a house, a shop, or a factory?
+Customer: It's a flat. 
+Agent: A flat, okay. Is the property in your name alone, or is it joint with someone?
+Customer: Well, what's the interest rate? 
+Agent: The senior loan expert will be able to confirm the exact interest rates for you. Is the property in your name alone, or is it joint with someone?
+Customer: I joined with my wife. 
+Agent: Joint with your wife, that's fine. Do you have the original property documents available for verification?
+Customer: Yes. I have the originals. 
+Agent: That's good. How much loan amount are you looking for?
+Customer: Around fifteen no. Fifty lakh. 
+Agent: Fifty lakh, got it. Are you salaried or self-employed?
+Customer: I'm salute. 
+Agent: I assume you mean salaried. Is your income received in your bank account or in cash?
+Customer: It comes to my bank. 
+Agent: That's perfect. Roughly what is the current market value of the property?
+Customer: Around ninety lux. 
+Agent: Ninety lakh, okay. Over how many years would you like to repay it?
+Customer: And use. 
+Agent: Sorry, 
+Customer: Ten years. 
+Customer: Ten years. 
+Agent: Ten years, got it. Thank you, that is all I needed. A senior loan expert will call you back shortly to give you the exact interest rates.
+[tool: end_call]

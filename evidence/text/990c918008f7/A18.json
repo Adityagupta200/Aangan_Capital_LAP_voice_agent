@@ -1,0 +1,32 @@
+{
+ "case": "A18",
+ "chat_id": "chat_39a4fedf7c2b3939328186136fb",
+ "prompt_hash": "990c918008f7",
+ "variables": {},
+ "ai_messages": 2,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_699484f1d87139979e7666fa",
+   "role": "agent",
+   "created_timestamp": 1796883213894,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "How did you get my number? Is this a fraud call?"
+  },
+  {
+   "message_id": "message_6184bc53c2aa5e8c452b7e9a",
+   "role": "agent",
+   "created_timestamp": 1796883215337,
+   "content": "I understand. I am calling from Aangan Capital, and we will never ask you for an OTP or bank details. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 2
+   }
+  }
+ ]
+}

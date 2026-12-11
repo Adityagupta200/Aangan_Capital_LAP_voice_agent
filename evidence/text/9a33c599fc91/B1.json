@@ -1,0 +1,158 @@
+{
+ "case": "B1",
+ "chat_id": "chat_e3f43b8bff33d983c75c6993a5b",
+ "prompt_hash": "9a33c599fc91",
+ "variables": {},
+ "ai_messages": 11,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_5932cfa0dc3a0b75300e09e2",
+   "role": "agent",
+   "created_timestamp": 1796883118569,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_6275dbe444b3cda018b45e3c",
+   "role": "agent",
+   "created_timestamp": 1796883119800,
+   "content": "Thank you. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_0eb1edd3a3b7ef8f0a359fac",
+   "role": "agent",
+   "created_timestamp": 1796883121113,
+   "content": "What type of property is it? A house or flat, a shop or office, or a factory?",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "It is a flat, residential."
+  },
+  {
+   "message_id": "message_3a3f75dfa5516a0c6a914a45",
+   "role": "agent",
+   "created_timestamp": 1796883122340,
+   "content": "A flat, okay. Is the property in your name alone, or is it joint with someone?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Only in my name."
+  },
+  {
+   "message_id": "message_27fcf86a57a568b957d773bb",
+   "role": "agent",
+   "created_timestamp": 1796883123566,
+   "content": "Got it. Do you have the original property documents available for verification?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, I have the originals."
+  },
+  {
+   "message_id": "message_d86ba3d63627bacbe3e16cdc",
+   "role": "agent",
+   "created_timestamp": 1796883124788,
+   "content": "How much loan amount are you looking for? ",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "50 lakh."
+  },
+  {
+   "message_id": "message_f8b49dd3720479ace2e1e785",
+   "role": "agent",
+   "created_timestamp": 1796883126059,
+   "content": "Fifty lakh, okay. Are you salaried or self-employed?",
+   "metadata": {
+    "response_id": 7
+   }
+  },
+  {
+   "role": "customer",
+   "content": "I am salaried."
+  },
+  {
+   "message_id": "message_bc2424a3f5279e66cb29a766",
+   "role": "agent",
+   "created_timestamp": 1796883127407,
+   "content": "And is your income received in your bank account or in cash? ",
+   "metadata": {
+    "response_id": 8
+   }
+  },
+  {
+   "role": "customer",
+   "content": "The salary comes to my bank."
+  },
+  {
+   "message_id": "message_8c1eb7e4b39608d5bb3ed6ee",
+   "role": "agent",
+   "created_timestamp": 1796883128734,
+   "content": "That's great. Roughly what is the current market value of the property?",
+   "metadata": {
+    "response_id": 9
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Around 90 lakh."
+  },
+  {
+   "message_id": "message_4ab07b8787698794acf45f88",
+   "role": "agent",
+   "created_timestamp": 1796883130072,
+   "content": "Got it. Over how many years would you like to repay it?",
+   "metadata": {
+    "response_id": 10
+   }
+  },
+  {
+   "role": "customer",
+   "content": "10 years."
+  },
+  {
+   "message_id": "message_25cd9795573addeb5b27ab96",
+   "role": "agent",
+   "created_timestamp": 1796883131560,
+   "content": "Thank you, that is all I needed. A senior loan expert will call you back shortly to give you the exact interest rates.",
+   "metadata": {
+    "response_id": 11
+   }
+  },
+  {
+   "message_id": "message_1b9dbcf7271308ed2fccab8a",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796883131561,
+   "tool_call_id": "chatcmpl-tool-99ea20e07e2d6827",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

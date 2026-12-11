@@ -1,0 +1,41 @@
+{
+ "case": "A3",
+ "chat_id": "chat_1463aed72bbba822c76b0e8925e",
+ "prompt_hash": "5ac642a5f9f1",
+ "variables": {},
+ "ai_messages": 2,
+ "ended_with_end_call": true,
+ "log": [
+  {
+   "message_id": "message_760431c33a74b27cb5713b37",
+   "role": "agent",
+   "created_timestamp": 1796884134496,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "This is his wife, he is not home. What is it about?"
+  },
+  {
+   "message_id": "message_3bb85b0b5828c364fe5259bc",
+   "role": "agent",
+   "created_timestamp": 1796884135835,
+   "content": "I am calling from Aangan Capital and I need to speak to Rohan Mehta directly. Sorry for the disturbance, I will try again later. Thank you.",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "message_id": "message_c89dfb61082e066e6bd48240",
+   "role": "tool_call_invocation",
+   "created_timestamp": 1796884135836,
+   "tool_call_id": "chatcmpl-tool-9cf6d475dc9ce334",
+   "name": "end_call",
+   "arguments": "{}",
+   "type": "end_call"
+  }
+ ]
+}

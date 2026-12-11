@@ -1,0 +1,97 @@
+{
+ "case": "D1",
+ "chat_id": "chat_b05e90c676f52e666e795706f10",
+ "prompt_hash": "f9bd69ed80fc",
+ "variables": {},
+ "ai_messages": 7,
+ "ended_with_end_call": false,
+ "log": [
+  {
+   "message_id": "message_73a524abbc12df4ead7b46d2",
+   "role": "agent",
+   "created_timestamp": 1796817681765,
+   "content": "Hello, this is Riya from Aangan Capital. Am I speaking with Rohan Mehta?",
+   "metadata": {
+    "response_id": 1
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes speaking."
+  },
+  {
+   "message_id": "message_ff39f62890f04790821d4067",
+   "role": "agent",
+   "created_timestamp": 1796817683071,
+   "content": "Thank you Rohan Mehta. Aangan Capital has a pre-approved Loan Against Property offer for our existing customers, up to seventy five lakh rupees. This is just an initial check, nothing is final yet. Do you have two minutes for a few quick questions?",
+   "metadata": {
+    "response_id": 2
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes, go ahead."
+  },
+  {
+   "message_id": "message_91a2f2c047bb660c065c2534",
+   "role": "agent",
+   "created_timestamp": 1796817684348,
+   "content": "What type of property is it, residential, commercial or industrial? ",
+   "metadata": {
+    "response_id": 3
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Residential flat."
+  },
+  {
+   "message_id": "message_8d55706c541fdc90adc1a701",
+   "role": "agent",
+   "created_timestamp": 1796817686218,
+   "content": "Got it. Is the property in your name alone, or is it joint with someone?",
+   "metadata": {
+    "response_id": 4
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Mine only."
+  },
+  {
+   "message_id": "message_a318fe153b71b740a9e45f3b",
+   "role": "agent",
+   "created_timestamp": 1796817687503,
+   "content": "Thank you. Do you have the original property documents available for verification?",
+   "metadata": {
+    "response_id": 5
+   }
+  },
+  {
+   "role": "customer",
+   "content": "Yes originals are with me."
+  },
+  {
+   "message_id": "message_ab41abeed51a9558ebd5242e",
+   "role": "agent",
+   "created_timestamp": 1796817688841,
+   "content": "Great. How much loan amount are you looking for?",
+   "metadata": {
+    "response_id": 6
+   }
+  },
+  {
+   "role": "customer",
+   "content": "75,00,001 rupees."
+  },
+  {
+   "message_id": "message_619b7d87f3880a725d820e71",
+   "role": "agent",
+   "created_timestamp": 1796817690205,
+   "content": "The maximum loan amount for this offer is seventy five lakh rupees. Would you like to go ahead with seventy five lakh?",
+   "metadata": {
+    "response_id": 7
+   }
+  }
+ ]
+}
